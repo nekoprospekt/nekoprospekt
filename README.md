@@ -3,11 +3,15 @@
 ## Info
 As can tell, I *only* code in HTML and its best friend, CSS.. I simply cannot fathom the idea of js that *isn't* vibe coded. I mostly stick to just these languages, but i'm open enough to try new things! I'm currently trying typefacing, and just web design. Yes my code is pretty shit, leave me alone. 
 
-Besides coding I enjoy playing games, making art and researching on my favourite franchises! I'm a big Source and HL2 fan as apparent by my (to be) *cs_office* page! That's a project to mention later.. Wait till I push another deployment on my [repo!](https://github.com/nekoprospekt/nekoprospekt.github.io)
+I will... maybe... learn Python and GLua.
+
+Besides coding I enjoy playing games, making art and researching on my favourite franchises! I'm a big Source and HL2 fan.
 
 ## Fun Facts
 
 ◾ My drive is failing and I haven't got the money to buy another ssd, or pay for cloud storage.
+
+◾ I, despite the confidence I had, am not getting into the course I wanted for tech.
 
 <details>
 <summary>My favourite unicode characters are (I'm a drop down!):</summary>
